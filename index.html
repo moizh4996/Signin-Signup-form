@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signin / Signup Form</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- ✅ SweetAlert2 CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="form-box">
+      <h2 id="form-title">Signup</h2>
+      
+      <!-- Signup / Signin Form -->
+      <form id="auth-form">
+        <div class="input-group">
+          <input type="text" id="username" placeholder="Username" required>
+        </div>
+
+        <!-- Password field -->
+        <div class="input-group password-group">
+          <input type="password" id="password" placeholder="Password" required>
+          <span class="toggle-password" data-target="password">👁️</span>
+        </div>
+
+        <!-- Confirm Password field (only for signup) -->
+        <div class="input-group password-group" id="confirm-group">
+          <input type="password" id="confirm-password" placeholder="Confirm Password" required>
+          <span class="toggle-password" data-target="confirm-password">👁️</span>
+        </div>
+
+        <button type="submit" id="submit-btn">Signup</button>
+      </form>
+
+      <p id="toggle-text">
+        Already have an account? 
+        <a href="#" id="toggle-link">Signin</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
